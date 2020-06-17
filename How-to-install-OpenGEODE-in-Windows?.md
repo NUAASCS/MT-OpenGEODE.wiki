@@ -1,3 +1,10 @@
+# Suggestion
+
+The best way to install OpenGEODE in windows is to download the TASTE environment, because the former is a part of the latter. Please go to the [TASTE WEB](https://taste.tools/) or [Here 64-bit](https://download.tuxfamily.org/taste/TASTE-VM-9.1-beta2-64bit.ova) to download the latest version of the TASTE tool. 
+
+You only need to open the TASTE virtual machine and then open the terminal, input the command 'opengeode' to get the GUI of OpenGEODE , or use the command 'opengeode --help' to find all features!
+
+
 #Preparation
 
 1. download the windows version of OpenGEODE from [TASTE wiki](http://download.tuxfamily.org/taste/opengeode_windows.zip)
