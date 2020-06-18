@@ -10,8 +10,9 @@ The windows version is very old and lacks maintenance， if you really need a wi
 
 1. download the windows version of OpenGEODE from [TASTE wiki](http://download.tuxfamily.org/taste/opengeode_windows.zip)
 2. download the release version (source code) of ASN.1 compiler from [ASN.1 Github](https://github.com/ttsiodras/asn1scc/releases)
-3. download the latest version of Virtual Studio from [VS](https://visualstudio.microsoft.com/) in order to build the ASN.1 compiler on your computer.
+3. download the latest version of Virtual Studio from [VS](https://visualstudio.microsoft.com/) in order to build the ASN.1 compiler on your computer. (I select Microsoft Visual Studio Community 2019 Version 16.6.2.)
 
 # Installation
 
-...
+1. The _opengeode_windows.zip_ must be unzipped to the path _C:/temp/_
+2. To compile the ASN.1 project, we need some necessary components during the installation of VS: **F#** and **.NETFramework4.5**
