@@ -1,0 +1,4 @@
+# Modeling principles
+During using OpenGEODE to model functionality and generate Ada code. We find some modeling principles should be followed:
+
+1. The name of variables should not be the same with / similar the type defined in _*.asn_, because the current OpenGEODE is case-sensitive， but at the Ada level, the target code is case-insensitive. For instance, you can define a declaration _DCL trigger Trigger_, but the generated Ada code (_trigger : aliased Trigger_) will show a syntax error! 
