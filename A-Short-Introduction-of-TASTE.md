@@ -6,7 +6,7 @@ It relies on two complementary languages, AADL and ASN.1, that allow creating em
 
 # TASTE Introduction [1] [2]
 
-[TASTE overview](https://github.com/NUAASCS/MT-OpenGEODE/blob/master/Image/TheTASTEToolset.jpg)
+![TASTE overview](https://github.com/NUAASCS/MT-OpenGEODE/blob/master/Image/TheTASTEToolset.jpg)
 
 
 **The philosophy is to let the user only focus on his functional code, letting him write it in the language of his choice,** may it be a modelling language or a low-level implementation language.
