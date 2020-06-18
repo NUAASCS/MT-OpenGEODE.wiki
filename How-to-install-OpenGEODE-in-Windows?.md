@@ -22,3 +22,8 @@ The windows version is very old and lacks maintenance， if you really need a wi
 ![build asn1f4 project](https://github.com/NUAASCS/MT-OpenGEODE/blob/master/Image/vsp.png)
 
 4. The path of the generated asn.1 compiler should be added to the system path. My asn.1 compiler is _C:\temp\asn1scc\Asn1f4\bin\Debug\Asn1f4.exe_
+
+# Usage
+
+1. Open the OPenGEODE located in _C:\temp\opengeode_windows\opengeode.exe_
+2. Use the asn.1 compiler on command like _asn1f4.exe --help_ or _asn1f4.exe -Ada yourfile.asn_
