@@ -14,5 +14,11 @@ The windows version is very old and lacks maintenance， if you really need a wi
 
 # Installation
 
-1. The _opengeode_windows.zip_ must be unzipped to the path _C:/temp/_
+1. The _opengeode_windows.zip_ must be unzipped to the path _C:\temp\_
 2. To compile the ASN.1 project, we need some necessary components during the installation of VS: **F#** and **.NETFramework4.5**
+![necessary components of VS](https://github.com/NUAASCS/MT-OpenGEODE/blob/master/Image/vs.png)
+
+3. Open _Asn1.sln_ and build the Asn1f4 project (right-click/build)
+![build asn1f4 project](https://github.com/NUAASCS/MT-OpenGEODE/blob/master/Image/vsp.png)
+
+4. The path of the generated asn.1 compiler should be added to the system path. My asn.1 compiler is _C:\temp\asn1scc\Asn1f4\bin\Debug\Asn1f4.exe_
